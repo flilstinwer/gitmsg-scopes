@@ -1,0 +1,15 @@
+# <type>(<scope>): <summary>
+#
+# Types: feat fix docs test chore refactor perf build ci
+# Scopes: core ssh proxy keys hosts defaults
+#
+# Subject: imperative, <= 72 chars, no trailing period
+# Body: wrap at 72 chars, explain why not what
+# Footer: Refs: #123, Closes: #123
+#
+# Examples:
+# feat(ssh): add host alias for staging
+# fix(proxy): preserve jump host order
+# docs(keys): document rotation window
+#
+# Remove lines starting with # before saving.
