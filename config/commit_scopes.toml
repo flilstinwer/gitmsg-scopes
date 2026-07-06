@@ -1,0 +1,47 @@
+[template]
+path = '.gitmessage'
+max_subject_length = 72
+require_scope = true
+allow_breaking_change = true
+trim_comments = true
+
+[types]
+names = ['feat', 'fix', 'docs', 'test', 'chore', 'refactor', 'perf', 'build', 'ci', 'revert']
+summary = 'lowercase type, required scope, imperative summary'
+
+[scopes]
+core = 'shared defaults and bootstrap'
+ssh = 'ssh client and server settings'
+proxy = 'jump hosts and forwarding rules'
+keys = 'key generation and permissions'
+hosts = 'host aliases and match blocks'
+agents = 'ssh-agent forwarding and lifetimes'
+known_hosts = 'host key verification'
+tunnels = 'local and remote port forwarding'
+config = 'include and conditional blocks'
+security = 'ciphers, macs, and algorithms'
+logs = 'verbose output and diagnostics'
+packaging = 'dotfile layout and install paths'
+
+[validation]
+subject_pattern = '^[a-z]+[(][a-z0-9-]+[)]: .+'
+forbidden_prefixes = ['wip', 'tmp', 'squash']
+max_body_width = 72
+footer_keys = ['Refs', 'Closes', 'Signed-off-by']
+
+[examples]
+good = [
+  'feat(ssh): add host alias for staging',
+  'fix(proxy): preserve jump host order',
+  'docs(keys): document rotation window'
+]
+bad = [
+  'update stuff',
+  'fix ssh',
+  'wip(proxy): test'
+]
+
+[notes]
+body = 'Explain why the change is needed.'
+subject = 'Keep the subject under 72 characters.'
+footer = 'Use Refs or Closes only when a ticket exists.'
