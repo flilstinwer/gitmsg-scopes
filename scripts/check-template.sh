@@ -27,6 +27,7 @@ grep -qxF '[types]' "$scopes" || fail 'missing types table'
 grep -qxF '[scopes]' "$scopes" || fail 'missing scopes table'
 grep -qxF '[validation]' "$scopes" || fail 'missing validation table'
 grep -qxF '[examples]' "$scopes" || fail 'missing examples table'
+grep -q '^max_subject_length = 72$' "$scopes" || fail 'subject width changed'
 
 if command -v python3 >/dev/null 2>&1; then
   python3 - "$scopes" <<'PY'
